@@ -2,8 +2,8 @@ name: Publicar Noticias IA Automáticas
 
 on:
   schedule:
-    # Se ejecuta lunes y jueves a las 09:00 UTC (10:00 en España) para ahorrar créditos de Netlify
-    - cron: '0 9 * * 1,4'
+    # Se ejecuta los lunes a las 09:00 UTC (10:00 en España) para ahorrar créditos de Netlify
+    - cron: '0 9 * * 1'
   workflow_dispatch: # Te permite probarlo manualmente con un botón en GitHub
 
 permissions:

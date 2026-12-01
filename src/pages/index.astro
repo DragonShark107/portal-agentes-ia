@@ -37,12 +37,12 @@ const restoNoticias = todasLasNoticias.filter((n) => n.id !== destacada?.id);
         </time>
       </div>
       <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-3">
-        <a href={`/noticias/${destacada.id}`} class="hover:text-indigo-600 transition-colors">
+        <a href={`/noticias/${destacada.id}/`} class="hover:text-indigo-600 transition-colors">
           {destacada.data.title}
         </a>
       </h2>
       <p class="text-slate-600 mb-5 leading-relaxed">{destacada.data.description}</p>
-      <a href={`/noticias/${destacada.id}`} class="inline-flex items-center font-semibold text-sm text-indigo-600 hover:text-indigo-700">
+      <a href={`/noticias/${destacada.id}/`} class="inline-flex items-center font-semibold text-sm text-indigo-600 hover:text-indigo-700">
         Leer análisis completo →
       </a>
     </article>
@@ -69,13 +69,13 @@ const restoNoticias = todasLasNoticias.filter((n) => n.id !== destacada?.id);
                 </time>
               </div>
               <h3 class="text-lg font-bold text-slate-900 mb-2">
-                <a href={`/noticias/${noticia.id}`} class="hover:text-indigo-600 transition-colors">
+                <a href={`/noticias/${noticia.id}/`} class="hover:text-indigo-600 transition-colors">
                   {noticia.data.title}
                 </a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4">{noticia.data.description}</p>
             </div>
-            <a href={`/noticias/${noticia.id}`} class="text-xs font-semibold text-indigo-600 hover:underline">
+            <a href={`/noticias/${noticia.id}/`} class="text-xs font-semibold text-indigo-600 hover:underline">
               Leer artículo →
             </a>
           </article>
